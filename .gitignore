@@ -1,0 +1,37 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+*.swp
+*.bak
+
+# Arquivos de dados gerados
+saviansk_dictionary_*.csv
+saviansk_conjugation.csv
+saviansk_pronunciation_guide.txt
+
+# Arquivos de áudio/TTS (se você gerar)
+*.mp3
+*.wav
+*.ogg
+
+# IDE / Editor configs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db

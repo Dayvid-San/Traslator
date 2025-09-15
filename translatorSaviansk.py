@@ -20,6 +20,7 @@ import argparse
 import csv
 import re
 from pathlib import Path
+from fallback import Fallback
 
 # Paths padrão (espera-se que o CSV tenha sido criado em /mnt/data)
 BASE_DIRS = [Path('./'), Path('/mnt/data')]
@@ -31,11 +32,7 @@ for d in BASE_DIRS:
         break
 
 # Fallback dictionary embutido (se CSV não existir)
-FALLBACK = {
-    'eu':'ia','você':'koe','nós':'iany','ele':'on','ela':'on','vocês':'vy','eles':'ony',
-    'ser':'prot','estar':'prot','ter':'instan','ir':'tuvan','fazer':'drian',
-    'sol':'lonion','lua':'vitra','água':'nitxina','fogo':'krosk','terra':'gaska','guerra':'kroskion','paz':'lani'
-}
+FALLBACK = Fallback.getFallback()
 
 # Carregar dicionário CSV (saviansk,português)
 pt_to_sav = {}
